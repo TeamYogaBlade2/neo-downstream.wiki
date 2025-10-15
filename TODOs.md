@@ -1,1 +1,1 @@
-1. port MT6589 support to `aosp-android-mediatek-sprout-3.4-kitkat-mr2`
+1. port MT6589 support to `neo-v3.4` (based on `aosp-android-mediatek-sprout-3.4-kitkat-mr2`)
