@@ -1,10 +1,14 @@
-## `aosp`
+## `aosp-mtk`
 
 https://android.googlesource.com/kernel/mediatek (https://github.com/akku1139/aosp-mirror-kernel_mediatek)
 
 ## `lineageos`
 
 https://github.com/LineageOS/android_kernel_mediatek_sprout
+
+## `aosp-common` (TODO)
+
+https://android.googlesource.com/kernel/common.git (https://github.com/aosp-mirror/kernel_common)
 
 ## `stable`
 
