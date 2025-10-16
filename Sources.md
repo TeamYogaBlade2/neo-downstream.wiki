@@ -17,3 +17,13 @@ https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git (https://github
 ## `mainline`
 
 https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git (https://github.com/torvalds/linux)
+
+***
+
+## MT6589 sources
+
+- https://github.com/bq/aquaris-5
+- https://github.com/bq/aquaris-5hd
+- https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc
+- https://github.com/dragonpt/android_kernel_asus_me173x
+- https://github.com/dragonpt/android_kernel_asus_me173x_new
