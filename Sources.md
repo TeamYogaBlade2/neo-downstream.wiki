@@ -22,6 +22,10 @@ https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git (https://gith
 
 ## MT6589 sources
 
+### `downstream/aquaris-5`
+
+https://github.com/bq/aquaris-5
+
 ### Newer
 
 - https://github.com/dragonpt/android_kernel_asus_me173x
