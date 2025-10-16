@@ -36,6 +36,10 @@ https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git (https://gith
 
 - https://github.com/TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc
 
+- https://github.com/dragonpt/android_kernel_asus_me173x_new/tree/cb941d654d06bb1d1430132bac27e77b88981dcd
+
+- https://github.com/dragonpt/android_kernel_asus_me173x/tree/e79043eae4cec0ead9e78a20014274a61805824b
+
 - https://github.com/kashifmin/KashKernel_4.2 (https://xdaforums.com/t/rom-cm11-port-unofficial-cyanogenmod-11-for-canvas-hd-v0-1-nxtgen.2676896/)
 
 - https://github.com/dhohasaizo/Acer_E2_3.4.5-9- (https://xdaforums.com/t/rom-cm11-kitkat-4-4-4-port-unofficial-acer-liquid-e2-v370.2766290/)
