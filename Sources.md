@@ -58,6 +58,8 @@ https://github.com/bq/aquaris-5
 
 - https://github.com/chrmhoffmann/android_kernel_wiko_stairway (https://xdaforums.com/t/rom-unofficial-wip-cyanogenmod-11-4-4-4-kitkat-for-wiko-stairway-mtk6589.2676086/ https://xdaforums.com/t/rom-unofficial-cyanogenmod-cm10-2-for-wiko-stairway-mt6589-wip.2467400/)
 
+- https://github.com/varunchitre15/MT6589_kernel_source
+
 ### KK
 
 - https://github.com/hyperion70/tinno89_wet_kk (https://xdaforums.com/t/rom-cm11-port-unofficial-cyanogenmod-11-for-canvas-hd-v0-1-nxtgen.2676896/)
