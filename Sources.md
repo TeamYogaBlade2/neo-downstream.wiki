@@ -6,7 +6,7 @@ https://android.googlesource.com/kernel/mediatek (https://github.com/akku1139/ao
 
 https://github.com/LineageOS/android_kernel_mediatek_sprout
 
-## `varunchitre15` (TODO)
+## `varunchitre15`
 
 https://github.com/varunchitre15/android_kernel_mediatek_sprout
 
