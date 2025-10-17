@@ -24,7 +24,7 @@ unknown | `mediatek/kernel/drivers/mtkpasr/Kconfig`
 
 ```sh
 while read line; do
-  git push origin v/${line}:refs/heads/[target prefix]/${line}
+  git push origin [remote source]/${line}:refs/heads/[target prefix]/${line}
 done << EOS
 cm-11.0
 cm-12.0
