@@ -6,6 +6,10 @@ https://android.googlesource.com/kernel/mediatek (https://github.com/akku1139/ao
 
 https://github.com/LineageOS/android_kernel_mediatek_sprout
 
+## `varunchitre15` (TODO)
+
+https://github.com/varunchitre15/android_kernel_mediatek_sprout
+
 ## `aosp-common`
 
 https://android.googlesource.com/kernel/common.git (https://github.com/aosp-mirror/kernel_common)
