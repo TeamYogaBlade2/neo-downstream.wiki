@@ -58,3 +58,12 @@ EOS
 | sandymanu/A117_MT6589_kernel | 3 | 4 | 5 | (空) | Saber-toothed Squirrel | [Makefile](https://github.com/sandymanu/A117_MT6589_kernel/blob/d9571f625d449077b5f7243e366995d5f17b3c3a/kernel/Makefile) |
 
 https://github.com/copilot/share/c27e50a8-0ae4-8cb0-9810-4801240969c3
+
+## PVR driver rev
+
+repo | PVRVERSION_BRANCHNAME | PVRVERSION_BUILD
+- | - | - | -
+bq/aquaris-5 | 1.12 | 2824438
+bq/aquaris-5HD | 1.12 | 2701748
+dhohasaizo/acer_v370_kk | 1.12 | 2824438
+hyperion70/tinno89_wet_kk | 1.12 | 2824438
