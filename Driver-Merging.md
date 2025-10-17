@@ -1,6 +1,6 @@
 https://github.com/TeamYogaBlade2/neo-downstream/tree/downstream/aquaris-5/mediatek/platform/mt6589/kernel/drivers
 
-- [ ] accdet
+- [x] accdet
 - [ ] auxadc
 - [ ] devapc
 - [ ] devinfo
