@@ -67,3 +67,621 @@ bq/aquaris-5 | 1.12 | 2824438
 bq/aquaris-5HD | 1.12 | 2701748
 dhohasaizo/acer_v370_kk | 1.12 | 2824438
 hyperion70/tinno89_wet_kk | 1.12 | 2824438
+
+https://github.com/search?q=%22%23define+PVRVERSION_BUILD%22+mt6589&ref=opensearch&type=code
+
+```js
+JSON.stringify(b.map(e => {
+    i=e.querySelectorAll('tr[role="row"]')
+    return [e.querySelectorAll('a[aria-keyshortcuts="Alt+ArrowUp"]')[0].href.replace('https://github.com/', ''), i[0].getElementsByTagName('td')[1].textContent, i[1].getElementsByTagName('td')[1].textContent]}))
+```
+
+```json
+[
+  [
+    "varunchitre15/MT6589_kernel_source",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "Dr-Shadow/android_kernel_mt6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "keesj/alps-fairphone-gpl",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "chrmhoffmann/android_kernel_wiko_stairway",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "hyperion70/iq451_mt6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "kashifmin/KashKernel_4.2",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "lenovo-a3-dev/android_kernel_lenovo_mt8389",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "kashifmin/KashKernel_MT6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "TeamYogaBlade/lenovo_b6000-8000_kernel_source",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "MasterAwesome/A820_kernel",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "PaoloW8/kernel_ZOPO",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "kashifmin/a116_kernel",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "MasterAwesome/A820_kernel",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "CoreJiayuG4/G4",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "kashifmin/a116_kernel",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "GuneetAtwal/Blaze.Kernel-MT6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "neomanu/NeoKernel-MT6589-A116",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "chrmhoffmann/android_kernel_fp_FP1",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "Red--Code/mt6589_kernel_3.4.67",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "aomp/KashKernel_MT6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "devbis/Jiayu-G4",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "Banjo0917/YONIP_A919i_MT6589_Kernel",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "MaciejMalczyk/android_kernel_lenovo_mt8389",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "sounddrill31/android_kernel_mt6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "DerTeufel/android_kernel_mt6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "WikoGeek-Unofficial/android_kernel_wiko_mt6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "kashifmin/BLU_LIFE_ONE",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "PrasannaC/NeoKernel-MT6589-A116",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "TeamYogaBlade2/android_kernel_lenovo_b8000_test",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "TeamYogaBlade2/android_kernel_lenovo_b8000_linux4.4-kitkat",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "dhohasaizo/Acer_E2_3.4.5-9-",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "enggmind/android_kernel_mt6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "yogeshvernekr/KashKernel_MT6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "sub77-mtk/KashKernel_MT6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "dragonpt/KashKernel_MT6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "ritugupta22/lenovo-P780",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "ritugupta22/lenovo-P780",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "daltonfury42/lenovo-P780",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "daltonfury42/lenovo-P780",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "dragonpt/android_kernel_ousheng_V9",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "sandymanu/A117_MT6589_kernel",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "SiddheshK15/android_kernel_a117_jb",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "luckasfb/G4",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "DerTeufel/G4",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "moto-penangf/android_kernel_a117_jb",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "noobas1937/android_kernel_lenovo_p780",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "TeamYogaBlade2/android_kernel_lenovo_b8000-jellybean_osc",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "kashifmin/MT6589_kernel_source",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "slfl/HUAWEI89_WE_JB2_610",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "dragonpt/Kernel_Asus_Memo_Pad_HD7",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "noobas1937/android_kernel_lenovo_p780-CN",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "dragonpt/android_kernel_ousheng_V9",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "seinlin/memo-HD7-alps_asus",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "sandymanu/A117_MT6589_kernel",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "SiddheshK15/android_kernel_a117_jb",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "dragonpt/KashKernel-MT6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "dragonpt/YONIP_MT6589_KERNEL",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "kashifmin/YONIP_MT6589_KERNEL",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "PrasannaC/KashKernel-MT6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "kashifmin/KashKernel-MT6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "coltox/alps-fairphone-gpl",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "YuxuanZuo/android_kernel_huawei_mt6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "Shr3ps/kernel_acer_a1-810_MT8125",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "rawmind/MT6589_kernel_source",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "laotie/MT6589_kernel_source",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "bmatichuk/KashKernel_4.2",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "dragonpt/alps-fairphone-gpl",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "enggmind/alps-fairphone-gpl",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "sparkmbox/kernel_acer_a1-810_MT8125",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "thiz11/mediatek",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "wangyx0055/MT6589_kernel_source",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "olerem/MT6589_kernel_source",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "minstrelsy/iq451_mt6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "iNarcissuss/KashKernel_4.2",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "Yaghiyah/MT6589_kernel_source",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "cewatkins/iq451_mt6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "DereckySany/MT6589_kernel_source",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "LJohnson2484/android_kernel_11",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "moto-penangf/android_kernel_a117_jb",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "blackrebel75/HUAWEI89_WE_JB_700",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "z3ntu/android_kernel_fairphone_FP1",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "dippyshere/lenovo-S6000-osc",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "TeamYogaBlade2/iq451_mt6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2204701"
+  ],
+  [
+    "bq/aquaris-5HD",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2701748"
+  ],
+  [
+    "devbis/aquaris-5HD",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2701748"
+  ],
+  [
+    "TeamYogaBlade2/android_kernel_lenovo_b8000-kitkat_osc",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2701748"
+  ],
+  [
+    "MediaDeb/aquaris-5HD",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2701748"
+  ],
+  [
+    "dragonpt/android_kernel_asus_me173x_new",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2564405"
+  ],
+  [
+    "dragonpt/android_kernel_asus_me173x",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2564405"
+  ],
+  [
+    "cakehonolulu/android_kernel_bq_Aquaris5HD",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2564405"
+  ],
+  [
+    "Shr3ps/android_kernel_acer_V370_MT6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2564405"
+  ],
+  [
+    "sandymanu/CM11_a250_kernel",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2564405"
+  ],
+  [
+    "sandymanu/CM11_a250_kernel",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2564405"
+  ],
+  [
+    "sandymanu/android_kernel_micromax_a117",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2564405"
+  ],
+  [
+    "mb-14/Xperia_C_Kernel",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2564405"
+  ],
+  [
+    "sandymanu/android_kernel_micromax_a117",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2564405"
+  ],
+  [
+    "jmpfbmx/android_kernel_bq_Aquaris5HD",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2564405"
+  ],
+  [
+    "SouceCalve/android_kernel_asus_me173x_new",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2564405"
+  ],
+  [
+    "Shr3ps/android_kernel_acer_E380_MT6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.9\"",
+    "#define PVRVERSION_BUILD             2564405"
+  ],
+  [
+    "bq/aquaris-5",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "irusanov/Lenovo_A820_kernel_kk",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "slfl/HUAWEI89_WE_KK_610",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "andreya108/bindu-kernel-mediatek",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "hyperion70/tinno89_wet_kk",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "ctpelok73/a117-MMX",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "bq/aquaris-5.7",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "chrmhoffmann/s9086b_wet_kk",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "dhohasaizo/acer_v370_kk",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "vo-1/iocean-X7-3.4.67-KK-kernel",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "slfl/HUAWEI89_WE_KK_700",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "blackrebel75/HUAWEI89_WE_KK_700",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "Mirenia20/test",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "Mirenia20/test",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "kashifmin/tinno89_wet_kk",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "SiddheshK15/s9086b_wet_kk",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "sounddrill31/A109-Kernel",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "Tonygris/aquaris-5.7",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "mildsunrise/aquaris-5",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "dragonpt/tinno89_wet_kk",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "astraube/kernel_w200_kk_4.4.2_3.4.67_mt6589",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ],
+  [
+    "andr7e/acer_v370_kk",
+    "#define PVRVERSION_BRANCHNAME       \"1.12\"",
+    "#define PVRVERSION_BUILD             2824438"
+  ]
+]
+```
