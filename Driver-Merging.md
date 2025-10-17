@@ -42,6 +42,47 @@ https://github.com/TeamYogaBlade2/neo-downstream/tree/downstream/aquaris-5/media
 - [ ] wdt
 
 ```
+./accdet/mt6582
+./auxadc/mt6582
+./btcvsd/mt6582
+./btif/mt6582
+./conn_soc/drv_wlan/mt_wifi/wlan/os/linux/hif/ahb/mt6582
+./devapc/mt6582
+./devinfo/mt6582
+./dispsys/mt6582
+./dual_ccci/mt6582
+./flashlight/src/mt6582
+./gpio/mt6582
+./gpu/mt6582
+./hdmitx/mt6582
+./i2c/mt6582
+./imgsensor/src/mt6582
+./jpeg/mt6582
+./keypad/mt6582
+./leds/mt6582
+./m4u/mt6582
+./masp/mt6582
+./met/platform/mt6582
+./mmc-host/mt6582
+./mrdump/mt6582
+./pmic_wrap/mt6582
+./power/mt6582
+./power_gs/mt6582
+./pwm/mt6582
+./rtc/mt6582
+./smi/mt6582
+./sound/mt6582
+./spi/mt6582
+./thermal/mt6582
+./uart/mt6582
+./usb20/mt6582
+./vibrator/mt6582
+./video/mt6582
+./videocodec/mt6582
+./wdt/mt6582
+```
+
+```
 Kconfig							      <
 Kconfig.drivers						      <
 Kconfig.kernel						      <
