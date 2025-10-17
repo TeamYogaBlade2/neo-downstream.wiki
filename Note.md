@@ -37,6 +37,10 @@ EOS
 
 ## downstream kernel versions
 
+- 3.4.5
+- 3.4.16
+- 3.4.67
+
 | Repository | VERSION | PATCHLEVEL | SUBLEVEL | EXTRAVERSION | NAME | Makefile Link |
 |------------|---------|------------|----------|--------------|--------------------------|-------------------------|
 | bq/aquaris-5 | 3 | 4 | 67 | (空) | Saber-toothed Squirrel | [Makefile](https://github.com/bq/aquaris-5/blob/bc1d0d0e35c969670e2d869001be944ad0c9c5e5/kernel/Makefile) |
