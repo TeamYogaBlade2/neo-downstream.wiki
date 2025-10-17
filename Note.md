@@ -62,7 +62,7 @@ https://github.com/copilot/share/c27e50a8-0ae4-8cb0-9810-4801240969c3
 ## PVR driver rev
 
 repo | PVRVERSION_BRANCHNAME | PVRVERSION_BUILD
-- | - | - | -
+- | - | -
 bq/aquaris-5 | 1.12 | 2824438
 bq/aquaris-5HD | 1.12 | 2701748
 dhohasaizo/acer_v370_kk | 1.12 | 2824438
