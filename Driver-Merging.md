@@ -40,3 +40,66 @@ https://github.com/TeamYogaBlade2/neo-downstream/tree/downstream/aquaris-5/media
 - [ ] videocodec
 - [ ] videox
 - [ ] wdt
+
+```
+Kconfig							      <
+Kconfig.drivers						      <
+Kconfig.kernel						      <
+Makefile						      <
+Makefile.custom						      <
+accelerometer						      <
+aee							      <
+alsps							      <
+boot							      <
+btcvsd							      <
+bthid							      <
+btif							      <
+cam_cal							      <
+ccci							      <
+ccmni							      <
+chargepump						      <
+cmmbdrv							      <
+combo							      <
+common_detect						      <
+conn_soc						      <
+dbg_dump						      <
+dum-char						      |	gdma
+eeprom							      <
+eint							      <
+emd_ctl							      <
+extmd							      <
+flashlight						      <
+fmradio							      <
+freqhopping						      <
+gator-driver						      <
+gps							      <
+gyroscope						      <
+hibcore							      <
+hwmon							      <
+imgsensor						      <
+ion_drv							      <
+kernel							      <
+							      >	ldvt
+lens							      <
+magnetometer						      <
+matv							      <
+mhl							      <
+mlog							      <
+mmp							      <
+mrdump							      <
+mt_logger						      <
+mtprof							      <
+nfc							      <
+partition						      <
+							      >	pmt
+power_gs						      |	power-loss-test
+ram_console						      <
+sched							      <
+selinux_warning						      <
+ssw							      <
+sync							      <
+							      >	touchpanel
+							      >	usb11
+wdk							      |	videox
+xlog							      <
+```
