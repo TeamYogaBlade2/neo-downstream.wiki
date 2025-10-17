@@ -19,3 +19,18 @@ aosp-mtk | downstream
 `arch/arm/Kconfig` | `mediatek/platform/mt6589/kernel/Kconfig/Platform`
 unknown | `kernel/sound/soc/mediatek/Kconfig`
 unknown | `mediatek/kernel/drivers/mtkpasr/Kconfig`
+
+## Auto push
+
+```sh
+while read line; do
+  git push origin v/${line}:refs/heads/[target prefix]/${line}
+done << EOS
+cm-11.0
+cm-12.0
+cm-12.1
+cm-14.0
+lineage-15.1
+and-more-branches
+EOS
+```
