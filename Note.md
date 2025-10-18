@@ -59,6 +59,159 @@ EOS
 
 https://github.com/copilot/share/c27e50a8-0ae4-8cb0-9810-4801240969c3
 
+## ALPS version
+
+https://github.com/search?q=%22MTK_PLATFORM+%3D+MT6589%22+%22MTK_BUILD_VERNO+%3D+%22&ref=opensearch&type=code&p=1
+
+```js
+JSON.stringify(Array.from(document.querySelector('div[data-testid="results-list"]').children).map(e => {
+    i=Array.from(e.querySelectorAll('tr[role="row"]')).map(c => c.getElementsByClassName('blob-code')[0]?.textContent ?? '').filter(t => {
+        return t.startsWith('MTK_BUILD_VERNO = ') || t.startsWith('MTK_PLATFORM = ')
+    }).sort()
+    e.getElementsByClassName('octicon-unfold')[0]?.parentElement.click()
+    return [e.querySelectorAll('a[aria-keyshortcuts="Alt+ArrowUp"]')[0].href.replace('https://github.com/', ''), i[0], i[1]]}))
+```
+
+```json
+[
+  [
+    "hyperion70/iq451_mt6589",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.2",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "kashifmin/KashKernel_4.2",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.2",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "PaoloW8/kernel_ZOPO",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.3",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "blackrebel75/android_device_huawei_g700",
+    "MTK_BUILD_VERNO = ALPS.L1.MP12.V1.2_WT6589.WE.L1",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "slfl/HUAWEI89_WE_KK_610",
+    "MTK_BUILD_VERNO = ALPS.KK1.MP5.V1.3",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "PaoloW8/kernel_ZOPO",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.3",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "dragonpt/android_kernel_asus_me173x_new",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.3",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "lenovo-a3-dev/android_kernel_lenovo_mt8389",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "devbis/Jiayu-G4",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.3",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "CoreJiayuG4/G4",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.3",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "chongbo2013/patchrom_n828",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.2",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "wuxianlin/MIUI_patchrom_A5300",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.2",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "dragonpt/android_kernel_asus_me173x",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.3",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "sounddrill31/dump_device_micromax_a109",
+    "MTK_BUILD_VERNO = ALPS.KK1.MP5.V1.5",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "RaNd250/aosp_4.2.1",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.3",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "blackrebel75/HUAWEI89_WE_KK_700",
+    "MTK_BUILD_VERNO = ALPS.KK1.MP5.V1.3",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "kashifmin/KashKernel_MT6589",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.2",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "YXJJ/patchrom_A830",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "ghbhaha/PatchRom_ColorOS_A920W",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.2",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "lenovo-a3-dev/android_kernel_lenovo_mt8389",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "slfl/HUAWEI89_WE_KK_700",
+    "MTK_BUILD_VERNO = ALPS.KK1.MP5.V1.3",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "kashifmin/KashKernel-MT6589",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.2",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "kashifmin/KashKernel_MT6589",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.2",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "kashifmin/KashKernel_MT6589",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.2",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "kashifmin/KashKernel_4.2",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.2",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "kashifmin/KashKernel_4.2",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.2",
+    "MTK_PLATFORM = MT6589",
+  ],
+  [
+    "PaoloW8/kernel_ZOPO",
+    "MTK_BUILD_VERNO = ALPS.JB2.MP.V1.3",
+    "MTK_PLATFORM = MT6589",
+  ],
+]
+```
+
 ## PVR driver rev
 
 repo | PVRVERSION_BRANCHNAME | PVRVERSION_BUILD
