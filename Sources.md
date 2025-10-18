@@ -26,6 +26,10 @@ https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git (https://github
 
 https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git (https://github.com/torvalds/linux)
 
+## aquaris-E4 (3.10.54, standard kernel structure)
+
+https://github.com/bq/aquaris-E4
+
 ***
 
 ## MT6589 sources
