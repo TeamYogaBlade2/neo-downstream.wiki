@@ -22,7 +22,7 @@
 - [ ] jogball
 - [ ] kpd
 - [ ] lcm
-- [ ] leds
+- [x] leds
 - [ ] lens
 - [ ] magnetometer
 - [ ] matv
