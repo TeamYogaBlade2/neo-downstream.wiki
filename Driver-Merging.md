@@ -41,6 +41,43 @@ https://github.com/TeamYogaBlade2/neo-downstream/tree/downstream/aquaris-5/media
 - [ ] videox
 - [ ] wdt
 
+```sh
+$ diff a b
+2a3,5
+> btcvsd
+> btif
+> conn_soc/drv_wlan/mt_wifi/wlan/os/linux/hif/ahb
+7c10
+< gdma
+---
+> flashlight/src
+11a15
+> imgsensor/src
+14d17
+< ldvt
+18c21
+< met
+---
+> met/platform
+20,21c23
+< mt_etm
+< nand
+---
+> mrdump
+23d24
+< pmt
+25c26
+< power-loss-test
+---
+> power_gs
+32d32
+< touchpanel
+34d33
+< usb11
+39d37
+< videox
+```
+
 ```
 ./accdet/mt6582
 ./auxadc/mt6582
