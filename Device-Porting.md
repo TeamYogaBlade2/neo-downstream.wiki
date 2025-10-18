@@ -9,8 +9,8 @@
 - [ ] cam_cal
 - [ ] camera
 - [ ] ccci
-- [ ] core
-- [ ] dct
+- [x] core
+- [x] dct
 - [ ] eeprom
 - [ ] extmd
 - [ ] flashlight
