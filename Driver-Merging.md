@@ -5,9 +5,9 @@ https://github.com/TeamYogaBlade2/neo-downstream/tree/downstream/aquaris-5/media
 - [x] devapc
 - [x] devinfo
 - [x] dispsys
-- [ ] dual_ccci
+- [x] dual_ccci (missing asf)
 - [ ] gdma
-- [ ] gpio
+- [x] gpio (`CONFIG_MTK_FPGA` ?)
 - [ ] gpu
 - [ ] hdmitx
 - [ ] i2c
