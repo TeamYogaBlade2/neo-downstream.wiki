@@ -10,6 +10,10 @@ https://github.com/LineageOS/android_kernel_mediatek_sprout
 
 https://github.com/varunchitre15/android_kernel_mediatek_sprout
 
+## `emceethemouth`
+
+https://github.com/emceethemouth/kernel_androidone
+
 ## `aosp-common`
 
 https://android.googlesource.com/kernel/common.git (https://github.com/aosp-mirror/kernel_common)
