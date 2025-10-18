@@ -8,10 +8,10 @@ https://github.com/TeamYogaBlade2/neo-downstream/tree/downstream/aquaris-5/media
 - [x] dual_ccci (missing asf)
 - [ ] gdma
 - [x] gpio (`CONFIG_MTK_FPGA` ?)
-- [ ] gpu
+- [x] gpu
 - [ ] hdmitx
-- [ ] i2c
-- [ ] jpeg
+- [x] i2c
+- [x] jpeg (not in `drivers/misc/mediatek/Makefile`)
 - [ ] keypad
 - [ ] ldvt
 - [ ] leds
