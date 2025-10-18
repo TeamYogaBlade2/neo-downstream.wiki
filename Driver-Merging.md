@@ -12,34 +12,36 @@ https://github.com/TeamYogaBlade2/neo-downstream/tree/downstream/aquaris-5/media
 - [ ] hdmitx
 - [x] i2c
 - [x] jpeg (not in `drivers/misc/mediatek/Makefile`)
-- [ ] keypad
+- [x] keypad
 - [ ] ldvt
-- [ ] leds
-- [ ] m4u
+- [x] leds
+- [x] m4u
 - [ ] masp
 - [ ] met
-- [ ] mmc-host
+- [x] mmc-host
 - [ ] mt_etm
 - [ ] nand
-- [ ] pmic_wrap
+- [x] pmic_wrap
 - [ ] pmt
 - [ ] power
 - [ ] power-loss-test
-- [ ] pwm
-- [ ] rtc
-- [ ] smi
-- [ ] sound
-- [ ] spi
+- [x] pwm
+- [x] rtc
+- [x] smi
+- [x] sound
+- [x] spi
 - [ ] thermal
 - [ ] touchpanel
-- [ ] uart
+- [x] uart
 - [ ] usb11
-- [ ] usb20
-- [ ] vibrator
-- [ ] video
-- [ ] videocodec
+- [x] usb20
+- [x] vibrator
+- [x] video
+- [x] videocodec
 - [ ] videox
-- [ ] wdt
+- [x] wdt
+
+TODO: remove `MTK_` from source code (ex: `#ifdef MTK_SMARTBOOK_SUPPORT` )
 
 ```sh
 function gc() {ls $1 && cp -r ~/tmp/aquaris-5/mediatek/platform/mt6589/kernel/drivers/$1 ./$1/mt6589 && nano $1/mt6582/Makefile $1/mt6589/Makefile && git add -A && git commit -am "mt6589 driver: add $1" && git push}
