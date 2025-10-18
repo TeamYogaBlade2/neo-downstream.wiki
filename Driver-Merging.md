@@ -2,9 +2,9 @@ https://github.com/TeamYogaBlade2/neo-downstream/tree/downstream/aquaris-5/media
 
 - [x] accdet
 - [x] auxadc
-- [ ] devapc
-- [ ] devinfo
-- [ ] dispsys
+- [x] devapc
+- [x] devinfo
+- [x] dispsys
 - [ ] dual_ccci
 - [ ] gdma
 - [ ] gpio
@@ -40,6 +40,10 @@ https://github.com/TeamYogaBlade2/neo-downstream/tree/downstream/aquaris-5/media
 - [ ] videocodec
 - [ ] videox
 - [ ] wdt
+
+```sh
+function gc() {ls $1 && cp -r ~/tmp/aquaris-5/mediatek/platform/mt6589/kernel/drivers/$1 ./$1/mt6589 && nano $1/mt6582/Makefile $1/mt6589/Makefile && git add -A && git commit -am "mt6589 driver: add $1" && git push}
+```
 
 ```sh
 $ diff a b
