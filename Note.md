@@ -8,7 +8,7 @@ git diff --stat neo/v3.4:arch/arm/mach-mt6582 downstream/aquaris-5:mediatek/plat
 
 https://github.com/TeamYogaBlade2/neo-downstream/compare/aosp-common/deprecated/android-3.4...aosp-mtk/android-mediatek-sprout-3.4-kitkat-mr2
 
-## path
+## paths
 
 aosp-mtk | downstream
 -------- | ----------
@@ -27,6 +27,7 @@ aosp-mtk | downstream
 `arch/arm/mach-mt6589` | `mediatek/platform/mt6589/kernel/core`
 `drivers/misc/mediatek/kernel` | `mediatek/kernel/kernel`
 `drivers/misc/mediatek/[driver]/mt6589` | `mediatek/platform/mt6589/kernel/drivers`
+`arch/arm/mach-mt6582/[board]` | `mediatek/custom/[board,mt6589,common]/kernel`
 
 
 ## Auto push
