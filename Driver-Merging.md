@@ -42,7 +42,7 @@ https://github.com/TeamYogaBlade2/neo-downstream/tree/downstream/aquaris-5/media
 - [x] videocodec
 - [ ] videox
 - [x] wdt
-
+***
 - [x] flashlight
 
 TODO: remove `MTK_` from source code (ex: `#ifdef MTK_SMARTBOOK_SUPPORT` )
