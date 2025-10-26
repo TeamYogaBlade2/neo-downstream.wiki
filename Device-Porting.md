@@ -7,7 +7,7 @@
 - [ ] battery
 - [ ] btwlanem
 - [ ] cam_cal
-- [ ] camera
+- [x] camera
 - [ ] ccci
 - [x] core
 - [x] dct
