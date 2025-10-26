@@ -48,7 +48,7 @@ https://github.com/TeamYogaBlade2/neo-downstream/tree/downstream/aquaris-5/media
 TODO: remove `MTK_` from source code (ex: `#ifdef MTK_SMARTBOOK_SUPPORT` )
 
 ```sh
-for dir in drivers/misc/mediatek/*/; do; if [ -d "$dir" ]; then; echo "***** $dir *****"; make "$dir"; fi; done
+for dir in drivers/misc/mediatek/*/; do; if [ -d "$dir" ]; then; echo "***** $dir *****"; make "$dir"; if [ $? -ne 0 ]; then; break; fi; fi; done
 ```
 
 ```sh
