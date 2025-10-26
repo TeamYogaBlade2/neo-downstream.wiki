@@ -18,7 +18,7 @@ https://github.com/TeamYogaBlade2/neo-downstream/tree/downstream/aquaris-5/media
 - [ ] ldvt
 - [x] leds
 - [x] m4u
-- [ ] masp
+- [x] masp
 - [ ] met
 - [x] mmc-host
 - [ ] mt_etm
