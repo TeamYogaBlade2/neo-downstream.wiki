@@ -1,3 +1,9 @@
+## DeviceTree
+
+MT6580 uses dtsi.
+
+https://github.com/pmsourcedump/linux-wiko-lenny2/blob/master/arch/arm/boot/dts/mt6580.dtsi
+
 ## Compare with downstream
 
 ```sh
